@@ -18,6 +18,8 @@
       rel="stylesheet"
     />
 
+    <link rel="stylesheet" href="vendor/micro-cues/ui.css">
+
     <style>
       :root {
         --bg: #f5f0e8;
@@ -959,7 +961,7 @@
         <span class="lang-zh">回首頁</span>
         <span class="lang-en">Home</span>
       </a>
-      <button class="header-lang" id="langToggle">
+      <button class="mc-button header-lang" id="langToggle">
         <span class="lang-zh">EN</span>
         <span class="lang-en">中文</span>
       </button>
@@ -980,7 +982,7 @@
           <span class="lang-en">Enter your name to find your table</span>
         </label>
         <div class="search-box">
-          <input
+          <input class="mc-field"
             type="text"
             id="guestSearch"
             autocomplete="off"
@@ -999,7 +1001,7 @@
             <circle cx="11" cy="11" r="8" />
             <path d="m21 21-4.35-4.35" />
           </svg>
-          <button class="clear-btn" id="clearBtn" type="button">&times;</button>
+          <button class="mc-icon-button clear-btn" id="clearBtn" type="button">&times;</button>
           <div class="suggestions" id="suggestions"></div>
         </div>
 
@@ -1009,7 +1011,7 @@
             <span class="lang-en">Welcome! Your seat is at</span>
           </div>
           <div class="result-name" id="resultName"></div>
-          <div class="result-table-badge">
+          <div class="mc-badge result-table-badge">
             <svg
               viewBox="0 0 24 24"
               fill="none"
@@ -1227,7 +1229,7 @@
           <div class="popup-count" id="popupCount"></div>
         </div>
         <ul class="popup-guests" id="popupGuests"></ul>
-        <button class="popup-close" id="popupClose">
+        <button class="mc-icon-button popup-close" id="popupClose">
           <span class="lang-zh">關閉</span>
           <span class="lang-en">Close</span>
         </button>
@@ -1338,7 +1340,7 @@
               const isMatch = highlightName && g.name === highlightName;
               let extras =
                 g.seats > 1
-                  ? `<span class="seats-badge">&times;${g.seats}</span>`
+                  ? `<span class="mc-badge seats-badge">&times;${g.seats}</span>`
                   : "";
               let compTags = (g.companions || [])
                 .map(
