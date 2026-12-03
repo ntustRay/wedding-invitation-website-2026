@@ -34,13 +34,14 @@
 
     <!-- Fonts with display=swap for faster text rendering -->
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Noto+Serif+TC:wght@400;600;700&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vendor/micro-cues/ui.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Navigation Bar -->
     <nav class="navbar" id="navbar">
         <div class="nav-brand script">M & S</div>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <button class="mc-icon-button nav-toggle" id="navToggle" aria-label="Toggle Menu">
             <span></span>
             <span></span>
             <span></span>
@@ -67,7 +68,7 @@
                 <span class="lang-en">RSVP</span>
             </a></li>
         </ul>
-        <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+        <button class="mc-button lang-toggle" id="langToggle" aria-label="Toggle Language">
             <span class="lang-zh">EN</span>
             <span class="lang-en">中文</span>
         </button>
@@ -202,7 +203,7 @@
                 </div>
             </div>
             <div class="download-invitation">
-                <a href="assets/info/invitation-combined.png" download="MingRay-ShihYu-Wedding-Invitation.png" class="btn btn-primary">
+                <a href="assets/info/invitation-combined.png" download="MingRay-ShihYu-Wedding-Invitation.png" class="mc-button btn btn-primary">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                         <polyline points="7 10 12 15 17 10"/>
@@ -298,7 +299,7 @@
                         <span class="lang-zh">231新北市新店區北新路三段207之1號1樓</span>
                         <span class="lang-en">1F, No. 207-1, Sec. 3, Beixin Rd, Xindian Dist, New Taipei City 231</span>
                     </p>
-                    <a href="https://maps.google.com/?q=新店彭園會館" target="_blank" rel="noopener" class="btn btn-primary">
+                    <a href="https://maps.google.com/?q=新店彭園會館" target="_blank" rel="noopener" class="mc-button btn btn-primary">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
                             <circle cx="12" cy="10" r="3"/>
@@ -323,7 +324,7 @@
                 <span class="lang-en">We hope you can join us</span>
             </p>
             <div class="rsvp-content">
-                <a href="https://forms.gle/kwmS6KrVZunUGsHA8" target="_blank" rel="noopener" class="btn btn-primary btn-large">
+                <a href="https://forms.gle/kwmS6KrVZunUGsHA8" target="_blank" rel="noopener" class="mc-button btn btn-primary btn-large">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
                         <polyline points="14 2 14 8 20 8"/>
@@ -355,16 +356,16 @@
 
     <!-- Lightbox -->
     <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
-        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">&#10094;</button>
-        <button class="lightbox-next" id="lightboxNext" aria-label="Next">&#10095;</button>
+        <button class="mc-icon-button lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <button class="mc-icon-button lightbox-prev" id="lightboxPrev" aria-label="Previous">&#10094;</button>
+        <button class="mc-icon-button lightbox-next" id="lightboxNext" aria-label="Next">&#10095;</button>
         <div class="lightbox-content">
             <img src="" alt="" id="lightboxImg">
         </div>
     </div>
 
     <!-- Music Button (Floating) -->
-    <button class="music-toggle" id="musicToggle" aria-label="Toggle Music">
+    <button class="mc-icon-button music-toggle" id="musicToggle" aria-label="Toggle Music">
         <svg class="music-icon-on" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M9 18V5l12-2v13"/>
             <circle cx="6" cy="18" r="3"/>
@@ -379,7 +380,7 @@
     </button>
 
     <!-- Scroll Button -->
-    <button class="scroll-btn" id="scrollBtn" aria-label="Scroll">
+    <button class="mc-icon-button scroll-btn" id="scrollBtn" aria-label="Scroll">
         <svg class="scroll-btn-up" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M18 15l-6-6-6 6"/>
         </svg>
